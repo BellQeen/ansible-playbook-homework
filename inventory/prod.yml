@@ -1,0 +1,20 @@
+---
+all:
+  children:
+    clickhouse:
+      hosts:
+        clickhouse-01:
+          ansible_host: 84.201.165.86
+          ansible_user: mabulaev
+
+    vector:
+      hosts:
+        vector-01:
+          ansible_host: 103.76.53.96
+          ansible_user: mabulaev
+
+    lighthouse:
+      hosts:
+        lighthouse-01:
+          ansible_host: 111.88.145.14
+          ansible_user: mabulaev
